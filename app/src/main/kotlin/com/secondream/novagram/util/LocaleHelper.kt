@@ -12,7 +12,7 @@ import java.util.Locale
  */
 object LocaleHelper {
     /** Languages we actually ship strings for. "it" is the default `values`. */
-    private val SUPPORTED = setOf("it", "en", "es", "de", "fr")
+    private val SUPPORTED = setOf("it", "en", "es", "de", "fr", "ru", "uk")
 
     fun wrap(ctx: Context, languageTag: String): Context {
         val effective: String = if (languageTag.isNotBlank() && languageTag != "system") {

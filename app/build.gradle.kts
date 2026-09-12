@@ -16,15 +16,15 @@ if (keystorePropertiesFile.exists()) {
 
 android {
     namespace = "com.secondream.novagram"
-    compileSdk = 35
+    compileSdk = 36
     ndkVersion = "26.1.10909125"
 
     defaultConfig {
         applicationId = "com.secondream.novagram"
-        minSdk = 26
-        targetSdk = 35
-        versionCode = 285
-        versionName = "0.10.223"
+        minSdk = 28
+        targetSdk = 36
+        versionCode = 287
+        versionName = "0.10.225"
         ndk {
             abiFilters += listOf("arm64-v8a")
         }

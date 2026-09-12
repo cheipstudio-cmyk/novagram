@@ -58,7 +58,7 @@ class App : Application(), ImageLoaderFactory {
             // it, otherwise force English (never the Italian default).
             val deviceLang = (resources.configuration.locales.get(0)
                 ?: java.util.Locale.getDefault()).language
-            if (deviceLang in setOf("it", "en", "es", "de", "fr")) {
+            if (deviceLang in setOf("it", "en", "es", "de", "fr", "ru", "uk")) {
                 LocaleListCompat.getEmptyLocaleList()
             } else {
                 LocaleListCompat.forLanguageTags("en")

@@ -652,4 +652,6 @@
     <string name="proxy_remove">Remove</string>
     <string name="proxy_disable">Disable proxy</string>
     <string name="proxy_invalid">Invalid proxy link or details</string>
+    <string name="settings_language_ru">Русский</string>
+    <string name="settings_language_uk">Українська</string>
 </resources>

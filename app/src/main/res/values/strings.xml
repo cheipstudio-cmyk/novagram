@@ -666,4 +666,6 @@
     <string name="proxy_remove">Rimuovi</string>
     <string name="proxy_disable">Disabilita proxy</string>
     <string name="proxy_invalid">Link o dati proxy non validi</string>
+    <string name="settings_language_ru">Русский</string>
+    <string name="settings_language_uk">Українська</string>
 </resources>

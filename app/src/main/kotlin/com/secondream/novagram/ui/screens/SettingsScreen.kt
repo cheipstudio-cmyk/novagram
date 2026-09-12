@@ -1577,7 +1577,9 @@ private val LANGUAGE_OPTIONS = listOf(
     LanguageOption("en", R.string.settings_language_en),
     LanguageOption("es", R.string.settings_language_es),
     LanguageOption("fr", R.string.settings_language_fr),
-    LanguageOption("de", R.string.settings_language_de)
+    LanguageOption("de", R.string.settings_language_de),
+    LanguageOption("ru", R.string.settings_language_ru),
+    LanguageOption("uk", R.string.settings_language_uk)
 )
 
 @OptIn(androidx.compose.material3.ExperimentalMaterial3Api::class)
